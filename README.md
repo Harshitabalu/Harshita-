@@ -88,6 +88,24 @@ I am an Electronics and Communication Engineering student with a strong interest
 
 ![WhatsApp Image 2026-04-09 at 2 53 19 PM](https://github.com/user-attachments/assets/4692153d-5862-43e9-a113-6913207cd6fe)
 
+### 🚁 M-LTHD-Based Lightweight Temporal Human Detection for Maritime Search and Rescue Using Embedded UAVs
+
+**Dataset:** Real-time UAV video stream (RGB camera)  
+**Tools:** NodeMCU (ESP8266), Python, GPS, GSM  
+**Method:** Lightweight temporal human detection (M-LTHD) with embedded vision and temporal verification  
+
+**Outcome:**
+
+* Real-time Human Detection: Designed a UAV-based system capable of detecting humans in dynamic maritime environments with ~88.2% accuracy.  
+* False Positive Reduction: Implemented temporal verification to effectively distinguish human movement from waves, reflections, and background noise.  
+* Low Power & Efficient System: Achieved low power consumption (~260 mW) and low latency (~30 ms/frame), making it suitable for embedded UAV deployment.  
+* Emergency Response Enablement: Integrated GPS and GSM modules to transmit real-time location and alerts, enabling faster rescue operations (< 4.2 seconds alert time).  
+* Scalable SAR Application: Developed a cost-effective and lightweight solution suitable for maritime search & rescue and disaster management scenarios.
+
+![WhatsApp Image 2026-04-11 at 11 46 37 AM](https://github.com/user-attachments/assets/bcc6e1ee-20ee-4cb1-9e00-34ec3a6bfada)
+![WhatsApp Image 2026-04-11 at 11 46 06 AM](https://github.com/user-attachments/assets/a36f44a0-265e-48be-9fc7-2b79ed3372f9)
+![WhatsApp Image 2026-04-11 at 11 46 19 AM](https://github.com/user-attachments/assets/a3570b1a-7127-430d-b91a-80661a321d78)
+
 ## 🌱 Currently Learning
 
 * Google Earth Engine for large-scale geospatial analysis
